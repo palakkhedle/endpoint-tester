@@ -1,0 +1,15 @@
+{
+  "name": "endpoint-tester-interview",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@composio/core": "latest",
+    "openai": "^6.33.0",
+    "zod": "^4.3.6"
+  }
+}

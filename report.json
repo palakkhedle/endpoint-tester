@@ -1,0 +1,573 @@
+{
+  "timestamp": "2026-03-27T17:12:35.113Z",
+  "total_endpoints": 16,
+  "results": [
+    {
+      "tool_slug": "GMAIL_LIST_MESSAGES",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "messages": [
+          {
+            "id": "19d2baff269dbf78",
+            "threadId": "19d2bafec7173f7a"
+          },
+          {
+            "id": "19d2bafed605991a",
+            "threadId": "19d2bafed605991a"
+          },
+          {
+            "id": "19d2bafec7173f7a",
+            "threadId": "19d2bafec7173f7a"
+          },
+          {
+            "id": "19d2b951ff9fdade",
+            "threadId": "19d2b951ff9fdade"
+          },
+          {
+            "id": "19d2b951fe39b4f0",
+            "threadId": "19d2b951fe39b4f0"
+          },
+          {
+            "id": "19d2b7a9b49f3475",
+            "threadId": "19d2b7a9b49f3475"
+          },
+          {
+            "id": "19d2b7a9b05a42ce",
+            "threadId": "19d2b7a9b05a42ce"
+          },
+          {
+            "id": "19d2b6f50acbf33b",
+            "threadId": "19d2b6f4a8d462d8"
+          },
+          {
+            "id": "19d2b6f4acafad6e",
+            "threadId": "19d2b6f4acafad6e"
+          },
+          {
+            "id": "19d2b6f4a8d462d8",
+            "threadId": "19d2b6f4a8d462d8"
+          }
+        ],
+        "nextPageToken": "18296452771179759633",
+        "resultSizeEstimate": 201
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_SEND_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/send",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "id": "19d30488542f8842",
+        "threadId": "19d30488542f8842",
+        "labelIds": [
+          "SENT"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.send"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_LABELS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/labels",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "labels": [
+          {
+            "id": "CHAT",
+            "name": "CHAT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "SENT",
+            "name": "SENT",
+            "type": "system"
+          },
+          {
+            "id": "INBOX",
+            "name": "INBOX",
+            "type": "system"
+          },
+          {
+            "id": "IMPORTANT",
+            "name": "IMPORTANT",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          },
+          {
+            "id": "TRASH",
+            "name": "TRASH",
+            "messageListVisibility": "hide",
+            "labelListVisibility": "labelHide",
+            "type": "system"
+          }
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.labels"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_PROFILE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/profile",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "emailAddress": "testpalak01@gmail.com",
+        "messagesTotal": 26,
+        "threadsTotal": 20,
+        "historyId": "6923"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_CREATE_DRAFT",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/drafts",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "id": "r73465480961020685",
+        "message": {
+          "id": "19d30488578a0374",
+          "threadId": "19d30488578a0374",
+          "labelIds": [
+            "DRAFT"
+          ]
+        }
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.compose"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_THREADS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/threads",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "threads": [
+          {
+            "id": "19d2bafec7173f7a",
+            "snippet": "Address not found Your message wasn&#39;t delivered to test@example.com because the domain example.com couldn&#39;t be found. Check for typos or unnecessary spaces and try again. LEARN MORE This link",
+            "historyId": "6898"
+          },
+          {
+            "id": "19d2bafed605991a",
+            "snippet": "This is a test email for endpoint validation.",
+            "historyId": "6720"
+          },
+          {
+            "id": "19d2b951ff9fdade",
+            "snippet": "This is a test email for endpoint validation.",
+            "historyId": "6895"
+          },
+          {
+            "id": "19d2b951fe39b4f0",
+            "snippet": "This is a test email for endpoint validation.",
+            "historyId": "6504"
+          },
+          {
+            "id": "19d2b7a9b49f3475",
+            "snippet": "This is a test email for endpoint validation.",
+            "historyId": "6285"
+          }
+        ],
+        "nextPageToken": "07302680594362391449",
+        "resultSizeEstimate": 29
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_LIST_FOLDERS",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/folders",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/gmail/v1/users/me/folders</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_EVENTS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/events?maxResults=10</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_CREATE_EVENT",
+      "method": "POST",
+      "path": "/calendar/v3/calendars/primary/events",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/events</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_CALENDARS",
+      "method": "GET",
+      "path": "/calendar/v3/users/me/calendarList",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/users/me/calendarList?maxResults=10</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_LIST_REMINDERS",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/reminders",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/reminders</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_GET_MESSAGE",
+      "method": "GET",
+      "path": "/gmail/v1/users/me/messages/{messageId}",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "id": "19d2baff269dbf78",
+        "threadId": "19d2bafec7173f7a",
+        "labelIds": [
+          "UNREAD",
+          "IMPORTANT",
+          "CATEGORY_UPDATES",
+          "INBOX"
+        ],
+        "snippet": "Address not found Your message wasn&#39;t delivered to test@example.com because the domain example.com couldn&#39;t be found. Check for typos or unnecessary spaces and try again. LEARN MORE This link",
+        "payload": {
+          "partId": "",
+          "mimeType": "multipart/report",
+          "filename": "",
+          "headers": [
+            {
+              "name": "Delivered-To",
+              "value": "testpalak01@gmail.com"
+            },
+            {
+              "name": "Received",
+              "value": "by 2002:a05:7208:20ce:b0:fd:73e1:7d77 with SMTP id z14csp1565647rbz;        Thu, 26 Mar 2026 12:47:25 -0700 (PDT)"
+            },
+            {
+              "name": "X-Received",
+              "value": "by 2002:a17:907:c02:b0:b9b:4519:7914 with SMTP id a640c23a62f3a-b9b45197951mr58451866b.33.1774554444815;        Thu, 26 Mar 2026 12:47:24 -0700 (PDT)"
+            },
+            {
+              "name": "ARC-Seal",
+              "value": "i=1; a=rsa-sha256; t=1774554444; cv=none;        d=google.com; s=arc-20240605;        b=XqNqCquRh7eDp7YOQmIuGybHg8avH6YueYNfTnlKLAACHTDyj3eH5Gt6KlwVxazTLU         ADTU/xB4SeWno8f/H2AJBjbmUxnVfCSYHDcKD+hXv2aiwHlSyxs2/abrUN1yZ/jy4m/7         fOGDTVd7T9Ui5JyzK3JlfiIO/ALy/KiRT24CjWCaCXE5FDbocINY3IuzL1iluHVMpeLN         OmCRRl6TkFl45pNshTrE72l4OUhIPU0Voe53fq3Fb5UUqamAmyfsM41UniHiIGiUGe+v         wbf8leQmU5qmZ2JFy1PR3ScKc0vKHjd3cIg8l8zW5stP+v1UOcTnkJhFOcWL3LXrpOug         Oh5Q=="
+            },
+            {
+              "name": "ARC-Message-Signature",
+              "value": "i=1; a=rsa-sha256; c=relaxed/relaxed; d=google.com; s=arc-20240605;        h=in-reply-to:references:subject:from:date:message-id:auto-submitted         :to:dkim-signature;        bh=n5kHJF5BMmUifsrrH0fHPqAAfMOMkB6UbIIavjUGfqk=;        fh=vun4N3yIOJEBEh3kUZKnNY0SvbYLEgFBjs4CahoRNzM=;        b=Ntej9Ppg8vTgrktiOk+Dbb2YPpPt2kXFjBjIi3pL8M0fSRTbpaL8fMsmTD9u5WEVnk         qQgA203ynr5s2BPLNyswMJc1OQxFnIqTJUNZKMk9Kw5rsUroEQeFObPaLbeN7LuHDjw3         91vJ3jCdo2QVQFKjcG4oCRukdN8qTIuk6qSSaXw/TYtUbSoi5kyAJeGSiQtF1ob1FqVt         aJlpC6l8T+1gSMFVmWgNgJUFWb+dFt0iH4UvEF8Bjp4fPKy8kt9DvXWYh03RERAWlFEc         yQkVAI+TPNHhxPE8Tz0T6/3dbPAvjIf3Y+MwXZURnMqXlh1oST4Cflwu3PSUZL5I48vb         aU/w==;        dara=google.com"
+            }
+          ],
+          "body": {
+            "size": 0
+          },
+          "parts": [
+            {
+              "partId": "0",
+              "mimeType": "multipart/related",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "Content-Type",
+                  "value": "multipart/related; boundary=\"0000000000004c3f8f064df2a73e\""
+                }
+              ],
+              "body": {
+                "size": 0
+              },
+              "parts": [
+                {
+                  "partId": "0.0",
+                  "mimeType": "multipart/alternative",
+                  "filename": "",
+                  "headers": [
+                    {
+                      "name": "Content-Type",
+                      "value": "multipart/alternative; boundary=\"0000000000004c3f98064df2a73f\""
+                    }
+                  ],
+                  "body": {
+                    "size": 0
+                  },
+                  "parts": [
+                    {
+                      "partId": "0.0.0",
+                      "mimeType": "text/plain",
+                      "filename": "",
+                      "headers": [
+                        {
+                          "name": "Content-Type",
+                          "value": "text/plain; charset=\"UTF-8\""
+                        }
+                      ],
+                      "body": {
+                        "size": 564,
+                        "data": "DQoqKiBBZGRyZXNzIG5vdCBmb3VuZCAqKg0KDQpZb3VyIG1lc3NhZ2Ugd2Fzbid0IGRlbGl2ZXJlZCB0byB0ZXN0QGV4YW1wbGUuY29tIGJlY2F1c2UgdGhlIGRvbWFpbiBleGFtcGxlLmNvbSBjb3VsZG4ndCBiZSBmb3VuZC4gQ2hlY2sgZm9yIHR5cG9zIG9yIHVubmVjZXNzYXJ5IHNwYWNlcyBhbmQgdHJ5IGFnYWluLg0KDQpMZWFybiBtb3JlIGhlcmU6IGh0dHBzOi8vd3d3LnJmYy1lZGl0b3Iub3JnL2luZm8vcmZjNzUwNQ0KKFdhcm5pbmc6IFRoaXMgbGluayB3aWxsIHRha2UgeW91IHRvIGEgdGhpcmQtcGFydHkgc2l0ZSkNCg0KVGhlIHJlc3BvbnNlIHdhczoNCg0KRE5TIEVycm9yOiBETlMgdHlwZSAnbXgnIGxvb2t1cCBvZiBleGFtcGxlLmNvbSByZXNwb25kZWQgd2l0aCBjb2RlIE5PRVJST1INClRoZSBkb21haW4gZXhhbXBsZS5jb20gZG9lc24ndCByZWNlaXZlIGVtYWlsIGFjY29yZGluZyB0byB0aGUgYWRtaW5pc3RyYXRvcjogcmV0dXJuZWQgTnVsbCBNWC4gRm9yIG1vcmUgaW5mb3JtYXRpb24sIGdvIHRvIGh0dHBzOi8vd3d3LnJmYy1lZGl0b3Iub3JnL2luZm8vcmZjNzUwNQ0K"
+                      }
+                    },
+                    {
+                      "partId": "0.0.1",
+                      "mimeType": "text/html",
+                      "filename": "",
+                      "headers": [
+                        {
+                          "name": "Content-Type",
+                          "value": "text/html; charset=\"UTF-8\""
+                        }
+                      ],
+                      "body": {
+                        "size": 2009,
+                        "data": "DQo8aHRtbD4NCjxoZWFkPg0KPHN0eWxlPg0KKiB7DQpmb250LWZhbWlseTpSb2JvdG8sICJIZWx2ZXRpY2EgTmV1ZSIsIEhlbHZldGljYSwgQXJpYWwsIHNhbnMtc2VyaWY7DQp9DQo8L3N0eWxlPg0KPC9oZWFkPg0KPGJvZHk-DQo8dGFibGUgY2VsbHBhZGRpbmc9IjAiIGNlbGxzcGFjaW5nPSIwIiBjbGFzcz0iZW1haWwtd3JhcHBlciIgc3R5bGU9InBhZGRpbmctdG9wOjMycHg7YmFja2dyb3VuZC1jb2xvcjojZmZmZmZmOyI-PHRib2R5Pg0KPHRyPjx0ZD4NCjx0YWJsZSBjZWxscGFkZGluZz0wIGNlbGxzcGFjaW5nPTA-PHRib2R5Pg0KPHRyPjx0ZCBzdHlsZT0ibWF4LXdpZHRoOjU2MHB4O3BhZGRpbmc6MjRweCAyNHB4IDMycHg7YmFja2dyb3VuZC1jb2xvcjojZmFmYWZhO2JvcmRlcjoxcHggc29saWQgI2UwZTBlMDtib3JkZXItcmFkaXVzOjJweCI-DQo8aW1nIHN0eWxlPSJwYWRkaW5nOjAgMjRweCAxNnB4IDA7ZmxvYXQ6bGVmdCIgd2lkdGg9NzIgaGVpZ2h0PTcyIGFsdD0iRXJyb3IgSWNvbiIgc3JjPSJjaWQ6aWNvbi5wbmciPg0KPHRhYmxlIHN0eWxlPSJtaW4td2lkdGg6MjcycHg7cGFkZGluZy10b3A6OHB4Ij48dGJvZHk-DQo8dHI-PHRkPjxoMiBzdHlsZT0iZm9udC1zaXplOjIwcHg7Y29sb3I6IzIxMjEyMTtmb250LXdlaWdodDpib2xkO21hcmdpbjowIj4NCkFkZHJlc3Mgbm90IGZvdW5kDQo8L2gyPjwvdGQ-PC90cj4NCjx0cj48dGQgc3R5bGU9InBhZGRpbmctdG9wOjIwcHg7Y29sb3I6Izc1NzU3NTtmb250LXNpemU6MTZweDtmb250LXdlaWdodDpub3JtYWw7dGV4dC1hbGlnbjpsZWZ0Ij4NCllvdXIgbWVzc2FnZSB3YXNuJ3QgZGVsaXZlcmVkIHRvIDxhIHN0eWxlPSdjb2xvcjojMjEyMTIxO3RleHQtZGVjb3JhdGlvbjpub25lJz48Yj50ZXN0QGV4YW1wbGUuY29tPC9iPjwvYT4gYmVjYXVzZSB0aGUgZG9tYWluIGV4YW1wbGUuY29tIGNvdWxkbid0IGJlIGZvdW5kLiBDaGVjayBmb3IgdHlwb3Mgb3IgdW5uZWNlc3Nhcnkgc3BhY2VzIGFuZCB0cnkgYWdhaW4uDQo8L3RkPjwvdHI-DQo8dHI-PHRkIHN0eWxlPSJwYWRkaW5nLXRvcDoyNHB4O2NvbG9yOiM0Mjg1RjQ7Zm9udC1zaXplOjE0cHg7Zm9udC13ZWlnaHQ6Ym9sZDt0ZXh0LWFsaWduOmxlZnQiPg0KPGEgc3R5bGU9InRleHQtZGVjb3JhdGlvbjpub25lIiBocmVmPSJodHRwczovL3d3dy5yZmMtZWRpdG9yLm9yZy9pbmZvL3JmYzc1MDUiPkxFQVJOIE1PUkU8L2E-DQo8L3RkPjwvdHI-DQo8dHI-PHRkIHN0eWxlPSJtYXJnaW4tdG9wOjhweDtmb250LXN0eWxlOml0YWxpYztmb250LXNpemU6MTJweDtjb2xvcjojNzU3NTc1Ij4NCjxpbWcgc3R5bGU9InBhZGRpbmc6MCA0IDAgMDtmbG9hdDpsZWZ0IiB3aWR0aD0xMiBoZWlnaHQ9MTIgYWx0PSJXYXJuaW5nIiBzcmM9ImNpZDp3YXJuaW5nX3RyaWFuZ2xlLnBuZyI-DQpUaGlzIGxpbmsgd2lsbCB0YWtlIHlvdSB0byBhIHRoaXJkLXBhcnR5IHNpdGUNCjwvdGQ-PC90cj4NCjwvdGJvZHk-PC90YWJsZT4NCjwvdGQ-PC90cj4NCjwvdGJvZHk-PC90YWJsZT4NCjwvdGQ-PC90cj4NCjx0ciBzdHlsZT0iYm9yZGVyOm5vbmU7YmFja2dyb3VuZC1jb2xvcjojZmZmO2ZvbnQtc2l6ZToxMi44cHg7d2lkdGg6OTAlIj4NCjx0ZCBhbGlnbj0ibGVmdCIgc3R5bGU9InBhZGRpbmc6NDhweCAxMHB4Ij4NClRoZSByZXNwb25zZSB3YXM6PGJyLz4NCjxwIHN0eWxlPSJmb250LWZhbWlseTptb25vc3BhY2UiPg0KRE5TIEVycm9yOiBETlMgdHlwZSAnbXgnIGxvb2t1cCBvZiBleGFtcGxlLmNvbSByZXNwb25kZWQgd2l0aCBjb2RlIE5PRVJST1INClRoZSBkb21haW4gZXhhbXBsZS5jb20gZG9lc24ndCByZWNlaXZlIGVtYWlsIGFjY29yZGluZyB0byB0aGUgYWRtaW5pc3RyYXRvcjogcmV0dXJuZWQgTnVsbCBNWC4gRm9yIG1vcmUgaW5mb3JtYXRpb24sIGdvIHRvIGh0dHBzOi8vd3d3LnJmYy1lZGl0b3Iub3JnL2luZm8vcmZjNzUwNQ0KPC9wPg0KPC90ZD4NCjwvdHI-DQo8L3Rib2R5PjwvdGFibGU-DQo8L2JvZHk-DQo8L2h0bWw-DQo="
+                      }
+                    }
+                  ]
+                },
+                {
+                  "partId": "0.1",
+                  "mimeType": "image/png",
+                  "filename": "icon.png",
+                  "headers": [
+                    {
+                      "name": "Content-Type",
+                      "value": "image/png; name=\"icon.png\""
+                    },
+                    {
+                      "name": "Content-Disposition",
+                      "value": "attachment; filename=\"icon.png\""
+                    },
+                    {
+                      "name": "Content-Transfer-Encoding",
+                      "value": "base64"
+                    },
+                    {
+                      "name": "Content-ID",
+                      "value": "<icon.png>"
+                    }
+                  ],
+                  "body": {
+                    "attachmentId": "ANGjdJ-lxVOOQZrug1nwdxo-mH2fg7JzjICt2Qj-Ozjzs0FjXTP2GjT-_D05gsw1lbZ7nhXnOxldVWHKGZt6TJvpdWfoxfAtGpNWDyafJZ11vg_ZyZUW3mJEf7YZmOh6O2DMIsCsgOQOZy96sAWfqgh83E0cBZOITywyNYhH_pKlfDyRhIrS9JEMpJJg4pl_9I9M4RlNmihBqQM3AshDnat-xG_1uc4oar53xtTspbZTn-ya0b4b_ns97UUC3nwDLl2unF1NvPYrlde7EjexDpbRETso1IGJCoiFMSAE5KMMgM8w7FloWUdjyNAFocihcgerYe7mOuDdJc6KuDT2WKa-dqfGOxiVd7VMJNtB1ynKXvxGHcPLRnxK1SMUSH-0Baru4yWO-EkyMyiG5GSv",
+                    "size": 1450
+                  }
+                },
+                {
+                  "partId": "0.2",
+                  "mimeType": "image/png",
+                  "filename": "warning_triangle.png",
+                  "headers": [
+                    {
+                      "name": "Content-Type",
+                      "value": "image/png; name=\"warning_triangle.png\""
+                    },
+                    {
+                      "name": "Content-Disposition",
+                      "value": "attachment; filename=\"warning_triangle.png\""
+                    },
+                    {
+                      "name": "Content-Transfer-Encoding",
+                      "value": "base64"
+                    },
+                    {
+                      "name": "Content-ID",
+                      "value": "<warning_triangle.png>"
+                    }
+                  ],
+                  "body": {
+                    "attachmentId": "ANGjdJ8bN_DeZSQ75ZNwTYLJsik4yVGcWCbbbM7yPkTH2Qhhs_3C5T6Ih_g1DEqBQw8vYbZrsz5EOQ-22Yho0pi9Npz_VSUPcm0EsDzFfSyDoabcGATg5mfMewbUlYuX07mzfDkX2AlMR2CQxNO2doE_jo_KSySFs3w1204ot5lMW9WBkQzyhaunCQhDlNF_6X0J0hD8MO6eSzljIaGpTfFIpE385DNgD33uzcq4RilDuNrGqdBlzAh--uwxP-qzBYZjAMDMP5El6HLjc6kgH3NsWQ0hwCI90_Ryz4eqO0avKdkveo1Xs0OiXW1_6N9P0r9qaBfiX53DMbtAWy2KtggI6I5R7trq6Yv8cASIMMj3wUf8dFDJeVSKH2hmFGaonN1Lo79aMYchjkLenPef",
+                    "size": 466
+                  }
+                }
+              ]
+            },
+            {
+              "partId": "1",
+              "mimeType": "message/delivery-status",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "Content-Type",
+                  "value": "message/delivery-status"
+                }
+              ],
+              "body": {
+                "size": 0
+              },
+              "parts": [
+                {
+                  "partId": "1.0",
+                  "mimeType": "text/plain",
+                  "filename": "",
+                  "headers": [
+                    {
+                      "name": "Reporting-MTA",
+                      "value": "dns; googlemail.com"
+                    },
+                    {
+                      "name": "Arrival-Date",
+                      "value": "Thu, 26 Mar 2026 12:47:23 -0700 (PDT)"
+                    },
+                    {
+                      "name": "X-Original-Message-ID",
+                      "value": "<CAAKhzkgsmO0cDwyGd1jcERSaph8BqcK3GNGS5_q6oEPZgo9s_A@mail.gmail.com>"
+                    }
+                  ],
+                  "body": {
+                    "size": 397,
+                    "data": "RmluYWwtUmVjaXBpZW50OiByZmM4MjI7IHRlc3RAZXhhbXBsZS5jb20NCkFjdGlvbjogZmFpbGVkDQpTdGF0dXM6IDUuMS4xMA0KRGlhZ25vc3RpYy1Db2RlOiBzbXRwOyBETlMgRXJyb3I6IEROUyB0eXBlICdteCcgbG9va3VwIG9mIGV4YW1wbGUuY29tIHJlc3BvbmRlZCB3aXRoIGNvZGUgTk9FUlJPUg0KIFRoZSBkb21haW4gZXhhbXBsZS5jb20gZG9lc24ndCByZWNlaXZlIGVtYWlsIGFjY29yZGluZyB0byB0aGUgYWRtaW5pc3RyYXRvcjogcmV0dXJuZWQgTnVsbCBNWC4gRm9yIG1vcmUgaW5mb3JtYXRpb24sIGdvIHRvIGh0dHBzOi8vd3d3LnJmYy1lZGl0b3Iub3JnL2luZm8vcmZjNzUwNQ0KTGFzdC1BdHRlbXB0LURhdGU6IFRodSwgMjYgTWFyIDIwMjYgMTI6NDc6MjQgLTA3MDAgKFBEVCkNCg=="
+                  }
+                }
+              ]
+            },
+            {
+              "partId": "2",
+              "mimeType": "text/rfc822-headers",
+              "filename": "",
+              "headers": [
+                {
+                  "name": "Content-Type",
+                  "value": "text/rfc822-headers"
+                }
+              ],
+              "body": {
+                "size": 3999,
+                "data": "QVJDLVNlYWw6IGk9MTsgYT1yc2Etc2hhMjU2OyB0PTE3NzQ1NTQ0NDQ7IGN2PW5vbmU7DQogICAgICAgIGQ9Z29vZ2xlLmNvbTsgcz1hcmMtMjAyNDA2MDU7DQogICAgICAgIGI9bHhMeW9SbUNydUpPUnZXZHBGdi9Fa1pBR1ZtM2lMT2FncU1PMkxaSTExOGtrYm04UC94dWpnck05WEdLd2NXR1FVDQogICAgICAgICBldXNFUWU0SVNvNnFrMW85MjlVaHd0VStDUTBMVS9xZHZOYXYzQnY0M0FCVE5mdDc1S1RCd2p1Q0NwZHNTSlNDcmxJTQ0KICAgICAgICAgR1M1bmlYV1MvS3o3T0VJNHN5YnkvNVJCbDgwS0dCTGZjbzZIakI3Q0tKdVJybU5DQXZVQk02NVVMMTFKR2ZqUjB2MVoNCiAgICAgICAgIENqbUltaWRqUEQrczVLTnZvanVweG5wTkVLYVo3dllFSnJzbXpTTzlkTStMdWJPZ0pYTVpYRXQ3MVRsRWhzZTNXTHRFDQogICAgICAgICA5cXRTOHZKOFE0MXBzUElaczlTc0dFTEJ6VFF2SWx1RisweVJvQXI2NVc4S0RtV1Nrek9hQkFsZnc1SllqWnl6WmtlRw0KICAgICAgICAgdWUzUT09DQpBUkMtTWVzc2FnZS1TaWduYXR1cmU6IGk9MTsgYT1yc2Etc2hhMjU2OyBjPXJlbGF4ZWQvcmVsYXhlZDsgZD1nb29nbGUuY29tOyBzPWFyYy0yMDI0MDYwNTsNCiAgICAgICAgaD10bzpzdWJqZWN0Om1lc3NhZ2UtaWQ6ZGF0ZTpmcm9tOm1pbWUtdmVyc2lvbjpka2ltLXNpZ25hdHVyZTsNCiAgICAgICAgYmg9UmI2SkxBRUV6aHRNeC9ZVkw1M3RBQXZnMGZhZ1cwVGFQRnRTeU43U0pGRT07DQogICAgICAgIGZoPTk0UkUwUE1KSlIwTDU1MTg2MUMyQmRFSUFnS2ZCUTZmelBwSnh0U2ViL3M9Ow0KICAgICAgICBiPWdYTkdrRWFZN0R6SWFQWE04WG9xclozaHZTNUE4RHBpbXFibGFmTnlieFRNUEFJMUtFck05ellTUmhPeTlTSzNiUQ0KICAgICAgICAgd3lOUU9SS1UrWEhxSVlNVUF4Mnpib2IzWWZiWnhRa0VaUTg3NC9vZCtFcWtGVEN5WUpvVUR4NlRpUmtzV0oyNXM2NmsNCiAgICAgICAgIHArSGNiUERaZ0tkMDFRL0I1a3lkVHNJSjFwaWM5aGRJb1FubnRQUlJ2cjRNTjFYMjRGc3JBelpWbm15RmpBUkF0cjJoDQogICAgICAgICA1OEp2bzlWWWVMbTRyaVNqM2ROZTk5dWxhVDNmbi9uRHorQ0RuVmsvQTlYa2pVdWNhWm95NFBQSWE1UUNGZCtxNWpMbw0KICAgICAgICAgVTEzN25ZUmk4ZUVVNTZ2aEZ6WVlodmZiaXZFc2MwakpqT0lFQk9LYlFXQ1orVVBVN05sM0pSTG4xWi9GcXo5blI5aEcNCiAgICAgICAgIDRVRFE9PTsNCiAgICAgICAgZGFybj1leGFtcGxlLmNvbQ0KQVJDLUF1dGhlbnRpY2F0aW9uLVJlc3VsdHM6IGk9MTsgbXguZ29vZ2xlLmNvbTsgYXJjPW5vbmUNCkRLSU0tU2lnbmF0dXJlOiB2PTE7IGE9cnNhLXNoYTI1NjsgYz1yZWxheGVkL3JlbGF4ZWQ7DQogICAgICAgIGQ9Z21haWwuY29tOyBzPTIwMjUxMTA0OyB0PTE3NzQ1NTQ0NDQ7IHg9MTc3NTE1OTI0NDsgZGFybj1leGFtcGxlLmNvbTsNCiAgICAgICAgaD10bzpzdWJqZWN0Om1lc3NhZ2UtaWQ6ZGF0ZTpmcm9tOm1pbWUtdmVyc2lvbjpmcm9tOnRvOmNjOnN1YmplY3QNCiAgICAgICAgIDpkYXRlOm1lc3NhZ2UtaWQ6cmVwbHktdG87DQogICAgICAgIGJoPVJiNkpMQUVFemh0TXgvWVZMNTN0QUF2ZzBmYWdXMFRhUEZ0U3lON1NKRkU9Ow0KICAgICAgICBiPWVDWkxIWVhwblRqYW5tekliRjJDTEFYVCszNm9HQ2FpSjdEbnQ1K0tzUXhITzl6STRFT0V5R3NkeXRCYmxQbmROVA0KICAgICAgICAgNVpBMm52MGpKK1BVSzNrUUdFMEdKVmZZM1ZKSlcxeVpaQWNibHZBa2ZWS2FOYk8yeXBTaUZ4U3lsN0Q0WittY3JaWDMNCiAgICAgICAgIGlsSWx6RUxsdk9DSW5Gd3hYdVRLUnhaZlR5MS9QenlRa2FSeFFXODNORThvQk1WVlNaTFpoWGtuUlB2YlA5T1E5djdUDQogICAgICAgICBrRnNsZFBWalFkSDZwQTY3Y0l2SmlXRUJTOTNyVG04SjJRRGRYMzhqZGIyejVicytmeDRFaHNZWlB6US9SUjFXdHFUaw0KICAgICAgICAgQWQvSjYzRzdnZTZlbWU2blFNRDFpU01VbVVhM25yQkFnNVlIWGw3WFV5b1A3L3BLcUtQSGlBTEZ1RUJmNzNSMlBSbWcNCiAgICAgICAgIFpJU2c9PQ0KWC1Hb29nbGUtREtJTS1TaWduYXR1cmU6IHY9MTsgYT1yc2Etc2hhMjU2OyBjPXJlbGF4ZWQvcmVsYXhlZDsNCiAgICAgICAgZD0xZTEwMC5uZXQ7IHM9MjAyNTExMDQ7IHQ9MTc3NDU1NDQ0NDsgeD0xNzc1MTU5MjQ0Ow0KICAgICAgICBoPXRvOnN1YmplY3Q6bWVzc2FnZS1pZDpkYXRlOmZyb206bWltZS12ZXJzaW9uOngtZ20tZ2cNCiAgICAgICAgIDp4LWdtLW1lc3NhZ2Utc3RhdGU6ZnJvbTp0bzpjYzpzdWJqZWN0OmRhdGU6bWVzc2FnZS1pZDpyZXBseS10bzsNCiAgICAgICAgYmg9UmI2SkxBRUV6aHRNeC9ZVkw1M3RBQXZnMGZhZ1cwVGFQRnRTeU43U0pGRT07DQogICAgICAgIGI9cmdsREdLak1BZWJlZlJIank1M252MkV5U0VBWnFjdEpXMklDRG9kSUo2RUNTT3BSTFc4VGtSc1FTS0ZFWFZISXRNDQogICAgICAgICA2OFY3YzY4NTdEZEJIYVRZRml1NVhmNEVwdU14bkpQWi80MnZPOWtaWWlFVi9JRG1JVkphdWdFekZZQ1FyZU5WNytHSg0KICAgICAgICAgcElac2ZyYzRndjlMWVA4V3hsVlF4QzlLRFBsOTh0R0lwSlFkZGFYcllOQ0prZ0diU1ZBanY1VjlmZzNjT0ZhYUliTmENCiAgICAgICAgIGs2S2pwZVd4RmFnblFhRWdnamVYRXZJL1pvWUh2STM1aDVIL0RhR2pyaDZ5eURMY1BjTS8wTWp4ZFFUVVoycFRVL0pkDQogICAgICAgICBQSHUrb3RhQ2grVEhzZVBPSTBXUEpVdWx4VjZpbVVFdEwwd3puM0ZiT3Z0dElsVHNzMTJzdDhJVU04dkJFSFZHSXdJMg0KICAgICAgICAgdm5JZz09DQpYLUdtLU1lc3NhZ2UtU3RhdGU6IEFPSnUwWXpIWkxTNzVOaGpzdnJBUCtnbTJHUUZ1OFJCa1A3Q3drS1orQWV1U1U5ajNLclBwYXBuDQoJdjBscGwxRUNJdWlKTnRrMm8yTjhXL2U5U2duWEpodjJqRk4zQW1PQ0phYmFDcUJwMUdMMENYQ2YydDZwcG5TWGRFYWZ1ckFDTDBoDQoJT2l0Y1BKZTRsU0hEa3Z3UEswRDA4ZnhOcUR1OE1SbGlheEE9PQ0KWC1HbS1HZzogQVRFWVF6d0owZHRNSTlMWnZ4Y3dhcWQ3dmYxd291T3VxdGtlb2c2ZlBvYkdScHN5a1ZoREYydWI0ZjBHL2RzZ3QzUw0KCXpZZU9sV2pkb2FybEpEMlNqbkg4cXZuT3BGTnpGRVJudzV6NzMwUCtaS2xRWUptNWJXL05EVlFuYjZFSXQxSmNmdDRhN25ITEJncA0KCUVjOHlCQmFGRHdFOE1ReFhOVE45bGgyVlIyYm1nK3luV05QV1UzUHo1QWkxTjYzUk5sLzM0eVQ2aDlEVDRYMlNrMFBQbmVtOXFNMw0KCUdHblZGOXc1QkFpMEIyTzNhRncrOEtaclROWmFyWU9CS0RtNTlaOWUwSm03N05aOVpKcnBrZmczWGRoUzFLMmt3Y3FXa2RoUjNhRQ0KCVZFR1JtQT09DQpNSU1FLVZlcnNpb246IDEuMA0KWC1SZWNlaXZlZDogYnkgMjAwMjphMTc6OTA3Ojk3MjE6YjA6Yjk3OmEwODY6YWM5ZCB3aXRoIFNNVFAgaWQNCiBhNjQwYzIzYTYyZjNhLWI5YTU0MjhlMDNmbXI2NDU5NDEwNjZiLjQzLjE3NzQ1NTQ0NDM1ODI7IFRodSwgMjYgTWFyIDIwMjYNCiAxMjo0NzoyMyAtMDcwMCAoUERUKQ0KUmVjZWl2ZWQ6IGZyb20gNTExNTY2NTYwODI4IG5hbWVkIHVua25vd24gYnkgZ21haWxhcGkuZ29vZ2xlLmNvbSB3aXRoDQogSFRUUFJFU1Q7IFRodSwgMjYgTWFyIDIwMjYgMTQ6NDc6MjMgLTA1MDANClJlY2VpdmVkOiBmcm9tIDUxMTU2NjU2MDgyOCBuYW1lZCB1bmtub3duIGJ5IGdtYWlsYXBpLmdvb2dsZS5jb20gd2l0aA0KIEhUVFBSRVNUOyBUaHUsIDI2IE1hciAyMDI2IDE0OjQ3OjIzIC0wNTAwDQpGcm9tOiB0ZXN0cGFsYWswMUBnbWFpbC5jb20NCkRhdGU6IFRodSwgMjYgTWFyIDIwMjYgMTQ6NDc6MjMgLTA1MDANClgtR20tRmVhdHVyZXM6IEFRUk9CekJYbTZtd2ZTSmNsaEJMT1hTSlRXbWRWQ25VRkhrQ2ZrOW9oQ3ZkazFFT2luWEZyZ0N1eGNkRGt6dw0KTWVzc2FnZS1JRDogPENBQUtoemtnc21PMGNEd3lHZDFqY0VSU2FwaDhCcWNLM0dOR1M1X3E2b0VQWmdvOXNfQUBtYWlsLmdtYWlsLmNvbT4NClN1YmplY3Q6IFRlc3QgRW1haWwgLSBFbmRwb2ludCBWYWxpZGF0aW9uDQpUbzogdGVzdEBleGFtcGxlLmNvbQ0KQ29udGVudC1UeXBlOiB0ZXh0L3BsYWluOyBjaGFyc2V0PSJVVEYtOCINCg0K"
+              }
+            }
+          ]
+        },
+        "sizeEstimate": 16280,
+        "historyId": "6864",
+        "internalDate": "1774554444000"
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_TRASH_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/trash",
+      "status": "valid",
+      "http_status_code": 200,
+      "response_summary": "Successfully executed with status 200. Endpoint is valid and accessible.",
+      "response_body": {
+        "id": "19d2baff269dbf78",
+        "threadId": "19d2bafec7173f7a",
+        "labelIds": [
+          "UNREAD",
+          "IMPORTANT",
+          "TRASH",
+          "CATEGORY_UPDATES"
+        ]
+      },
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GMAIL_ARCHIVE_MESSAGE",
+      "method": "POST",
+      "path": "/gmail/v1/users/me/messages/{messageId}/archive",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/gmail/v1/users/me/messages/19d2baff269dbf78/archive</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/gmail.modify"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_GET_EVENT",
+      "method": "GET",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/events/19d2baff269dbf78</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.readonly"
+      ],
+      "available_scopes": []
+    },
+    {
+      "tool_slug": "GOOGLECALENDAR_DELETE_EVENT",
+      "method": "DELETE",
+      "path": "/calendar/v3/calendars/primary/events/{eventId}",
+      "status": "invalid_endpoint",
+      "http_status_code": 404,
+      "response_summary": "Endpoint not found (404). This endpoint does not exist in the API.",
+      "response_body": "<!DOCTYPE html>\n<html lang=en>\n  <meta charset=utf-8>\n  <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">\n  <title>Error 404 (Not Found)!!1</title>\n  <style>\n    *{margin:0;padding:0}html,code{font:15px/22px arial,sans-serif}html{background:#fff;color:#222;padding:15px}body{margin:7% auto 0;max-width:390px;min-height:180px;padding:30px 0 15px}* > body{background:url(//www.google.com/images/errors/robot.png) 100% 5px no-repeat;padding-right:205px}p{margin:11px 0 22px;overflow:hidden}ins{color:#777;text-decoration:none}a img{border:0}@media screen and (max-width:772px){body{background:none;margin-top:0;max-width:none;padding-right:0}}#logo{background:url(//www.google.com/images/branding/googlelogo/1x/googlelogo_color_150x54dp.png) no-repeat;margin-left:-5px}@media only screen and (min-resolution:192dpi){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat 0% 0%/100% 100%;-moz-border-image:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) 0}}@media only screen and (-webkit-min-device-pixel-ratio:2){#logo{background:url(//www.google.com/images/branding/googlelogo/2x/googlelogo_color_150x54dp.png) no-repeat;-webkit-background-size:100% 100%}}#logo{display:inline-block;height:54px;width:150px}\n  </style>\n  <a href=//www.google.com/><span id=logo aria-label=Google></span></a>\n  <p><b>404.</b> <ins>That’s an error.</ins>\n  <p>The requested URL <code>/calendar/v3/calendar/v3/calendars/primary/events/19d2baff269dbf78</code> was not found on this server.  <ins>That’s all we know.</ins>\n",
+      "required_scopes": [
+        "https://www.googleapis.com/auth/calendar.events"
+      ],
+      "available_scopes": []
+    }
+  ],
+  "summary": {
+    "valid": 8,
+    "invalid_endpoint": 8,
+    "insufficient_scopes": 0,
+    "error": 0
+  }
+}
